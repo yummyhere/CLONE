@@ -1,0 +1,6 @@
+{
+  "name": "Dānish-o-Rāmish",
+  "description": "A community space and institute in Karachi dedicated to cultural revival, Urdu/Persian poetry, art therapy, and well-being.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
